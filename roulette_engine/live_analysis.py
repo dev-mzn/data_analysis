@@ -38,6 +38,7 @@ def loss_streak_stats(hit_flags: list[int]) -> dict[str, Any]:
     ordered = sorted(streaks)
     p95_idx = int(0.95 * (len(ordered) - 1)) if ordered else 0
     return {
+        "current_losing_streak": current,
         "max_loss_between_two_wins": max(streaks) if streaks else 0,
         "average_losing_streak": round(mean(streaks), 4) if streaks else 0,
         "median_losing_streak": median(streaks) if streaks else 0,
@@ -274,10 +275,18 @@ def live_terminal(
     prior_ranked: list[int] | None = None
     live_hits = {5: [], 8: [], 12: []}
     print(SAFETY_NOTE)
+    if seed_csv_path:
+        print(f"Seeded with {len(outcomes)} historical outcomes from CSV.")
+    else:
+        print("No seed CSV loaded. Live mode will build history only from entered numbers.")
+    if history_limit == 0:
+        print("History limit: all available outcomes.")
+    else:
+        print(f"History limit: latest {history_limit} outcomes.")
     print("Enter live roulette numbers 0-36. Type 'q' to quit.")
     while True:
         if outcomes:
-            prediction = RouletteEngine().predict(outcomes[-history_limit:])
+            prediction = RouletteEngine().predict(prediction_history(outcomes, history_limit))
             prior_ranked = [detail.number for detail in prediction.top(12)]
             print("Top 5:", prior_ranked[:5])
             print("Top 8:", prior_ranked[:8])
@@ -311,4 +320,28 @@ def live_terminal(
                     if flags
                 ),
             )
+            print(
+                "Live loss gaps:",
+                ", ".join(
+                    (
+                        f"top{size}=current_loss_streak:{loss_streak_stats(flags)['current_losing_streak']}, "
+                        f"max_loss_gap:{loss_streak_stats(flags)['max_loss_between_two_wins']}"
+                    )
+                    for size, flags in live_hits.items()
+                    if flags
+                ),
+            )
         outcomes.append(actual)
+
+
+def prediction_history(outcomes: list[int], history_limit: int) -> list[int]:
+    """Return the prediction slice for live mode.
+
+    `history_limit=0` means all available history. Positive values mean the latest N
+    outcomes. Negative values are invalid because they make live memory ambiguous.
+    """
+    if history_limit < 0:
+        raise ValueError("history_limit must be zero or positive.")
+    if history_limit == 0:
+        return list(outcomes)
+    return list(outcomes[-history_limit:])

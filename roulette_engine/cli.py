@@ -38,6 +38,7 @@ def main() -> None:
     parser.add_argument("--oldest-row-is-latest", action="store_true", help="Reverse parsed outcomes if CSV/text is newest first.")
     parser.add_argument("--warmup", type=int, default=None, help="Run backtest with the given warmup size.")
     parser.add_argument("--seed-live-csv", help="Optional live CSV history to seed terminal live mode.")
+    parser.add_argument("--no-seed", action="store_true", help="For terminal live mode, start with no CSV history.")
     parser.add_argument("--output-dir", default="reports/lightning_roulette", help="Directory for live CSV summary and logs.")
     parser.add_argument("--history-limit", type=int, default=500, help="Past spins used per live CSV prediction. Use 0 for all prior history.")
     parser.add_argument("--backtest-limit", type=int, default=5000, help="For live CSV, evaluate only the latest N predictions. Use 0 for all possible predictions.")
@@ -45,8 +46,9 @@ def main() -> None:
     args = parser.parse_args()
 
     if args.terminal_live:
+        seed_path = None if args.no_seed else (args.seed_live_csv or DEFAULT_LIVE_CSV)
         live_terminal(
-            args.seed_live_csv or DEFAULT_LIVE_CSV,
+            seed_path,
             history_limit=args.history_limit,
             session_gap_minutes=args.session_gap_minutes,
         )

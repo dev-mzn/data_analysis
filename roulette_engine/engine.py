@@ -13,6 +13,7 @@ from .metadata import BLACK_NUMBERS, RED_NUMBERS, SECTORS, SAFETY_NOTE, all_numb
 from .metadata import column_of, colour_of, dozen_of, low_high_of, odd_even_of, sectors_of
 from .metadata import validate_number, wheel_distance, wheel_neighbours
 from .patterns import Pattern, detect_patterns, historical_pattern_next_distribution, symbolic_value
+from .state_analysis import score_state_pressure
 
 WINDOWS = (3, 4, 5, 10, 15, 25, 50)
 GROUP_SIZES = (5, 8, 10, 12, 15, 18)
@@ -33,6 +34,8 @@ class Prediction:
     active_patterns: list[Pattern]
     pressure_dashboard: dict[str, Any]
     similar_matches: list[dict[str, Any]]
+    state_pressure_dashboard: dict[str, Any] = field(default_factory=dict)
+    state_continuation_correction: dict[str, Any] = field(default_factory=dict)
 
     def top(self, n: int) -> list[ScoreDetail]:
         return sorted(self.scores.values(), key=lambda item: item.final_score, reverse=True)[:n]
@@ -45,12 +48,13 @@ class RouletteEngine:
     """
 
     base_weights = {
-        "factor_pressure": 0.18,
+        "factor_pressure": 0.16,
         "pattern": 0.25,
         "wheel_sector_arc": 0.15,
-        "hot_gap": 0.12,
-        "similar_state": 0.20,
-        "adaptive_layer_performance": 0.10,
+        "hot_gap": 0.11,
+        "similar_state": 0.19,
+        "state_pressure": 0.05,
+        "adaptive_layer_performance": 0.09,
     }
 
     def __init__(
@@ -93,6 +97,7 @@ class RouletteEngine:
         hot_gap_scores, hot_gap_notes = self._score_hot_gap(history)
         similar_scores, similar_notes, similar_matches = self._score_similar_state(history)
         transition_scores, transition_notes = self._score_transitions(history)
+        state_scores, state_notes, state_dashboard, state_lookup = score_state_pressure(history, self.arcs)
 
         component_maps = {
             "factor_pressure": pressure_scores,
@@ -100,9 +105,23 @@ class RouletteEngine:
             "wheel_sector_arc": self._blend_maps(wheel_scores, transition_scores, 0.8, 0.2),
             "hot_gap": hot_gap_scores,
             "similar_state": similar_scores,
+            "state_pressure": state_scores,
             "adaptive_layer_performance": {n: 0.5 for n in all_numbers()},
         }
         normalized = {name: self._normalize(values) for name, values in component_maps.items()}
+        # State pressure is useful as confirmation, but noisy as a standalone selector.
+        # It only contributes strongly when another evidence layer already supports the number.
+        for number in all_numbers():
+            confirmation = max(
+                normalized["pattern"].get(number, 0.0),
+                normalized["wheel_sector_arc"].get(number, 0.0),
+                normalized["hot_gap"].get(number, 0.0),
+                normalized["similar_state"].get(number, 0.0),
+            )
+            if confirmation < 0.35:
+                normalized["state_pressure"][number] *= 0.20
+            else:
+                normalized["state_pressure"][number] *= confirmation
         details: dict[int, ScoreDetail] = {}
         for number in all_numbers():
             raw = sum(weights[name] * normalized[name].get(number, 0.0) for name in weights)
@@ -110,7 +129,7 @@ class RouletteEngine:
             final = max(0.0, min(1.0, raw - penalty))
             supports = []
             warnings = []
-            for note_map in [pressure_notes, pattern_notes, wheel_notes, hot_gap_notes, similar_notes, transition_notes]:
+            for note_map in [pressure_notes, pattern_notes, wheel_notes, hot_gap_notes, similar_notes, state_notes, transition_notes]:
                 supports.extend(note_map.get(number, []))
             if penalty:
                 warnings.append(f"contradiction penalty {penalty:.3f} from active pressure factors")
@@ -121,7 +140,7 @@ class RouletteEngine:
                 supports=supports[:10],
                 warnings=warnings,
             )
-        return Prediction(details, patterns, pressure, similar_matches)
+        return Prediction(details, patterns, pressure, similar_matches, state_dashboard, state_lookup)
 
     def factor_pressure(self, history: list[int]) -> dict[str, Any]:
         dashboard: dict[str, Any] = {}
@@ -226,6 +245,8 @@ class RouletteEngine:
             "cleaned_outcome_count": len(outcomes),
             "latest_outcome_summary": self._latest_summary(outcomes[-1]),
             "current_factor_pressure_dashboard": prediction.pressure_dashboard,
+            "current_state_pressure_analysis": prediction.state_pressure_dashboard,
+            "current_continuation_correction_analysis": prediction.state_continuation_correction,
             "current_active_pattern_dashboard": [pattern.__dict__ for pattern in prediction.active_patterns],
             "current_arc_sector_pressure": prediction.pressure_dashboard.get("25", {}),
             "top_5_candidate_numbers": [detail.number for detail in top5],

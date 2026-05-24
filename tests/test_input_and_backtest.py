@@ -2,6 +2,7 @@ import pytest
 
 from roulette_engine.engine import RouletteEngine
 from roulette_engine.input import parse_live_csv_records, parse_outcomes
+from roulette_engine.live_analysis import loss_streak_stats, prediction_history
 
 
 def test_csv_uses_only_number_column_and_latest_row_is_latest():
@@ -64,3 +65,24 @@ def test_backtest_uses_only_previous_data(monkeypatch):
         expected_index = 30 + offset
         assert history == outcomes[:expected_index]
         assert len(history) == expected_index
+
+
+def test_prediction_history_limit_uses_latest_n():
+    assert prediction_history([1, 2, 3, 4, 5], 3) == [3, 4, 5]
+
+
+def test_prediction_history_zero_uses_all_available_history():
+    assert prediction_history([1, 2, 3, 4, 5], 0) == [1, 2, 3, 4, 5]
+
+
+def test_prediction_history_rejects_negative_limit():
+    with pytest.raises(ValueError):
+        prediction_history([1, 2, 3], -1)
+
+
+def test_loss_streak_stats_counts_gaps_and_current_open_streak():
+    stats = loss_streak_stats([1, 0, 0, 1, 0, 1, 0, 0, 0])
+
+    assert stats["max_loss_between_two_wins"] == 3
+    assert stats["current_losing_streak"] == 3
+    assert stats["loss_streak_distribution"] == {0: 1, 1: 1, 2: 1, 3: 1}
