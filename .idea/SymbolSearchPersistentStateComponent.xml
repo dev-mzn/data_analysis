@@ -1,0 +1,2049 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SymbolSearchPersistentStateComponent">
+    <option name="entries">
+      <map>
+        <entry key="$PROJECT_DIR$/dynamic_roulette/__init__.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644732309" />
+                  <option name="hash" value="-1512466721" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/dynamic_roulette/cli.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644732719" />
+                  <option name="hash" value="1206093010" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="main" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/cli.py" />
+                    <option name="startLine" value="8" />
+                    <option name="endLine" value="9" />
+                    <option name="endCharacter" value="20" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/dynamic_roulette/engine.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644732609" />
+                  <option name="hash" value="-610700041" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="RouletteConfig" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="44" />
+                    <option name="endLine" value="53" />
+                    <option name="endCharacter" value="110" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="LayerScores" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="57" />
+                    <option name="endLine" value="65" />
+                    <option name="endCharacter" value="33" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="parse_outcomes" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="68" />
+                    <option name="endLine" value="113" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="normalise" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="116" />
+                    <option name="endLine" value="124" />
+                    <option name="endCharacter" value="91" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="loss_streaks" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="127" />
+                    <option name="endLine" value="138" />
+                    <option name="endCharacter" value="18" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="percentile" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="141" />
+                    <option name="endLine" value="146" />
+                    <option name="endCharacter" value="31" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="cosine_similarity" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="149" />
+                    <option name="endLine" value="155" />
+                    <option name="endCharacter" value="34" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="sequence_match" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="158" />
+                    <option name="endLine" value="161" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="RouletteEngine" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="164" />
+                    <option name="endLine" value="698" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="__init__" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="165" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="176" />
+                    <option name="endCharacter" value="83" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="validation_report" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="178" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="187" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="arc_pressure" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="189" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="206" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="pressure_dashboard" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="208" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="233" />
+                    <option name="endCharacter" value="74" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="factor_pressure_scores" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="235" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="269" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="pattern_scores" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="271" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="311" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="hot_gap_scores" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="313" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="339" />
+                    <option name="endCharacter" value="41" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_sector_arc_scores" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="341" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="373" />
+                    <option name="endCharacter" value="41" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="transition_scores" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="375" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="412" />
+                    <option name="endCharacter" value="41" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="fingerprint" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="414" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="429" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="fingerprint_similarity" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="431" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="445" />
+                    <option name="endCharacter" value="25" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="similar_state_scores" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="447" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="480" />
+                    <option name="endCharacter" value="50" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="adaptive_weights" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="482" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="496" />
+                    <option name="endCharacter" value="73" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="layer_scores" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="498" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="521" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="score" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="523" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="563" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="top_numbers" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="565" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="567" />
+                    <option name="endCharacter" value="107" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="update_layer_performance" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="569" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="574" />
+                    <option name="endCharacter" value="56" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="backtest" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="576" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="625" />
+                    <option name="endCharacter" value="85" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="random_baseline" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="627" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="638" />
+                    <option name="endCharacter" value="21" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="best_group_size" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="641" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="644" />
+                    <option name="endCharacter" value="103" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shuffle_test" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="646" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="649" />
+                    <option name="endCharacter" value="38" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="train_test_split_validation" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="651" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="661" />
+                    <option name="endCharacter" value="43" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="report" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="663" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="698" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="report_to_json" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="701" />
+                    <option name="endLine" value="709" />
+                    <option name="endCharacter" value="72" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="default" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="702" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="707" />
+                    <option name="endCharacter" value="25" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="build_arg_parser" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="712" />
+                    <option name="endLine" value="719" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="load_cli_outcomes" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="722" />
+                    <option name="endLine" value="730" />
+                    <option name="endCharacter" value="75" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="run_cli" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/engine.py" />
+                    <option name="startLine" value="733" />
+                    <option name="endLine" value="740" />
+                    <option name="endCharacter" value="12" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/dynamic_roulette/metadata.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644732405" />
+                  <option name="hash" value="-825025555" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="NumberMetadata" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="81" />
+                    <option name="endLine" value="89" />
+                    <option name="endCharacter" value="28" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="validate_number" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="92" />
+                    <option name="endLine" value="94" />
+                    <option name="endCharacter" value="90" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="column_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="97" />
+                    <option name="endLine" value="104" />
+                    <option name="endCharacter" value="62" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="dozen_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="107" />
+                    <option name="endLine" value="111" />
+                    <option name="endCharacter" value="46" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="street_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="114" />
+                    <option name="endLine" value="119" />
+                    <option name="endCharacter" value="40" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="colour_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="122" />
+                    <option name="endLine" value="130" />
+                    <option name="endCharacter" value="62" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="low_high_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="133" />
+                    <option name="endLine" value="137" />
+                    <option name="endCharacter" value="44" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="odd_even_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="140" />
+                    <option name="endLine" value="144" />
+                    <option name="endCharacter" value="47" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="sectors_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="147" />
+                    <option name="endLine" value="149" />
+                    <option name="endCharacter" value="78" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="arc_numbers" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="152" />
+                    <option name="endLine" value="162" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="build_arcs" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="165" />
+                    <option name="endLine" value="167" />
+                    <option name="endCharacter" value="88" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="arcs_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="173" />
+                    <option name="endLine" value="176" />
+                    <option name="endCharacter" value="75" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_neighbours" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="179" />
+                    <option name="endLine" value="184" />
+                    <option name="endCharacter" value="103" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_distance" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="187" />
+                    <option name="endLine" value="191" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="clockwise_distance" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="194" />
+                    <option name="endLine" value="197" />
+                    <option name="endCharacter" value="63" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_side" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="200" />
+                    <option name="endLine" value="202" />
+                    <option name="endCharacter" value="73" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="metadata_for" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="205" />
+                    <option name="endLine" value="216" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="value_for_factor" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="219" />
+                    <option name="endLine" value="240" />
+                    <option name="endCharacter" value="49" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="expected_probability" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/metadata.py" />
+                    <option name="startLine" value="243" />
+                    <option name="endLine" value="261" />
+                    <option name="endCharacter" value="67" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/dynamic_roulette/patterns.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644774738" />
+                  <option name="hash" value="-1394777953" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="Pattern" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="27" />
+                    <option name="endLine" value="35" />
+                    <option name="endCharacter" value="73" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="key" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="34" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="35" />
+                    <option name="endCharacter" value="73" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="primary_sector" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="38" />
+                    <option name="endLine" value="40" />
+                    <option name="endCharacter" value="44" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="primary_arc" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="43" />
+                    <option name="endLine" value="45" />
+                    <option name="endCharacter" value="50" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="factor_sequence" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="48" />
+                    <option name="endLine" value="73" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="symbolic_pattern_types" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="76" />
+                    <option name="endLine" value="141" />
+                    <option name="endCharacter" value="16" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="numeric_pattern_types" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="144" />
+                    <option name="endLine" value="158" />
+                    <option name="endCharacter" value="16" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="detect_patterns_for_window" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="161" />
+                    <option name="endLine" value="174" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="detect_all_window_patterns" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/dynamic_roulette/patterns.py" />
+                    <option name="startLine" value="177" />
+                    <option name="endLine" value="178" />
+                    <option name="endCharacter" value="105" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/reports/lightning_roulette/summary_report.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779646100542" />
+                  <option name="hash" value="-746895422" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/reports/lightning_roulette_recent500/summary_report.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779646179835" />
+                  <option name="hash" value="590404988" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/reports/lightning_roulette_recent500_row_order/summary_report.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779652651435" />
+                  <option name="hash" value="747723617" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/roulette_engine/__init__.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644985083" />
+                  <option name="hash" value="-1867099102" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/roulette_engine/cli.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779652527917" />
+                  <option name="hash" value="191746219" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="main" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/cli.py" />
+                    <option name="startLine" value="27" />
+                    <option name="endLine" value="77" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/roulette_engine/engine.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779652528015" />
+                  <option name="hash" value="588268256" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="ScoreDetail" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="22" />
+                    <option name="endLine" value="27" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="Prediction" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="31" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="96" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="top" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="37" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="96" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="RouletteEngine" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="41" />
+                    <option name="endLine" value="647" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="__init__" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="56" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="69" />
+                    <option name="endCharacter" value="48" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="validation_report" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="71" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="81" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="predict" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="83" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="124" />
+                    <option name="endCharacter" value="71" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="factor_pressure" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="126" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="149" />
+                    <option name="endCharacter" value="24" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="backtest" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="151" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="215" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="report" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="217" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="238" />
+                    <option name="endCharacter" value="21" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shuffle_test" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="240" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="246" />
+                    <option name="endCharacter" value="146" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="train_test_split" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="248" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="257" />
+                    <option name="endCharacter" value="126" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="final_walk_forward_validation" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="259" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="268" />
+                    <option name="endCharacter" value="129" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_distribution" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="270" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="292" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_expected_probabilities" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="294" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="315" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_score_factor_pressure" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="317" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="335" />
+                    <option name="endCharacter" value="44" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_score_patterns" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="337" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="356" />
+                    <option name="endCharacter" value="36" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_score_wheel_sector_arc" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="358" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="385" />
+                    <option name="endCharacter" value="28" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_score_hot_gap" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="387" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="406" />
+                    <option name="endCharacter" value="28" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_score_similar_state" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="408" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="440" />
+                    <option name="endCharacter" value="37" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_score_transitions" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="442" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="466" />
+                    <option name="endCharacter" value="28" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_number_belongs" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="468" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="485" />
+                    <option name="endCharacter" value="20" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_fingerprint" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="487" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="502" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_fingerprint_similarity" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="504" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="510" />
+                    <option name="endCharacter" value="99" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_cosine" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="513" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="517" />
+                    <option name="endCharacter" value="64" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_match_percentage" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="520" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="523" />
+                    <option name="endCharacter" value="67" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_distance_similarity" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="526" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="531" />
+                    <option name="endCharacter" value="42" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_normalize" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="534" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="539" />
+                    <option name="endCharacter" value="90" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_blend_maps" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="542" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="543" />
+                    <option name="endCharacter" value="89" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_adapt_weights" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="545" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="554" />
+                    <option name="endCharacter" value="74" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_repeat_frequency" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="556" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="559" />
+                    <option name="endCharacter" value="88" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_distance_summary" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="561" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="565" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_gap_distribution" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="567" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="568" />
+                    <option name="endCharacter" value="88" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_current_gap" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="571" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="575" />
+                    <option name="endCharacter" value="27" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_average_gap" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="578" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="582" />
+                    <option name="endCharacter" value="68" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_gap_rhythm_similarity" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="585" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="591" />
+                    <option name="endCharacter" value="71" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_random_baseline" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="593" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="597" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_loss_streak_stats" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="599" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="618" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_quick_hit_rate" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="620" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="626" />
+                    <option name="endCharacter" value="43" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_latest_summary" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="628" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="638" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_explain" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/engine.py" />
+                    <option name="startLine" value="641" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="647" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/roulette_engine/input.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779652527708" />
+                  <option name="hash" value="-1031621969" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="OutcomeRecord" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/input.py" />
+                    <option name="startLine" value="15" />
+                    <option name="endLine" value="23" />
+                    <option name="endCharacter" value="29" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_parse_token" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/input.py" />
+                    <option name="startLine" value="26" />
+                    <option name="endLine" value="34" />
+                    <option name="endCharacter" value="33" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="parse_outcomes" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/input.py" />
+                    <option name="startLine" value="37" />
+                    <option name="endLine" value="64" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="parse_csv_file" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/input.py" />
+                    <option name="startLine" value="67" />
+                    <option name="endLine" value="68" />
+                    <option name="endCharacter" value="92" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="parse_datetime" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/input.py" />
+                    <option name="startLine" value="71" />
+                    <option name="endLine" value="82" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="row_has_done" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/input.py" />
+                    <option name="startLine" value="85" />
+                    <option name="endLine" value="86" />
+                    <option name="endCharacter" value="78" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="parse_live_csv_records" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/input.py" />
+                    <option name="startLine" value="89" />
+                    <option name="endLine" value="133" />
+                    <option name="endCharacter" value="18" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/roulette_engine/live_analysis.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779652527815" />
+                  <option name="hash" value="1337552619" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="_json_default" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="20" />
+                    <option name="endLine" value="25" />
+                    <option name="endCharacter" value="21" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="loss_streak_stats" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="28" />
+                    <option name="endLine" value="46" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="summarize_group" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="49" />
+                    <option name="endLine" value="70" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="session_summary" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="73" />
+                    <option name="endLine" value="90" />
+                    <option name="endCharacter" value="15" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="data_quality_summary" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="93" />
+                    <option name="endLine" value="110" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="run_walk_forward_log" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="113" />
+                    <option name="endLine" value="176" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="analyze_live_csv_file" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="179" />
+                    <option name="endLine" value="263" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="live_terminal" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="266" />
+                    <option name="endLine" value="314" />
+                    <option name="endCharacter" value="31" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/roulette_engine/metadata.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644985192" />
+                  <option name="hash" value="2136438667" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="NumberMeta" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="43" />
+                    <option name="endLine" value="52" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="validate_number" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="55" />
+                    <option name="endLine" value="58" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="column_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="61" />
+                    <option name="endLine" value="66" />
+                    <option name="endCharacter" value="15" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="dozen_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="69" />
+                    <option name="endLine" value="73" />
+                    <option name="endCharacter" value="35" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="street_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="76" />
+                    <option name="endLine" value="80" />
+                    <option name="endCharacter" value="34" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="colour_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="83" />
+                    <option name="endLine" value="91" />
+                    <option name="endCharacter" value="73" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="low_high_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="94" />
+                    <option name="endLine" value="98" />
+                    <option name="endCharacter" value="44" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="odd_even_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="101" />
+                    <option name="endLine" value="105" />
+                    <option name="endCharacter" value="42" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="sectors_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="108" />
+                    <option name="endLine" value="110" />
+                    <option name="endCharacter" value="78" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_position" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="113" />
+                    <option name="endLine" value="115" />
+                    <option name="endCharacter" value="36" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_side_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="118" />
+                    <option name="endLine" value="120" />
+                    <option name="endCharacter" value="42" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_neighbours" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="123" />
+                    <option name="endLine" value="129" />
+                    <option name="endCharacter" value="88" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="clockwise_arc" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="132" />
+                    <option name="endLine" value="144" />
+                    <option name="endCharacter" value="14" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="build_arcs" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="147" />
+                    <option name="endLine" value="149" />
+                    <option name="endCharacter" value="90" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="arcs_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="152" />
+                    <option name="endLine" value="155" />
+                    <option name="endCharacter" value="82" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_distance" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="158" />
+                    <option name="endLine" value="163" />
+                    <option name="endCharacter" value="31" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="signed_wheel_distance" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="166" />
+                    <option name="endLine" value="173" />
+                    <option name="endCharacter" value="16" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="metadata_for" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="176" />
+                    <option name="endLine" value="188" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="all_numbers" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/metadata.py" />
+                    <option name="startLine" value="191" />
+                    <option name="endLine" value="192" />
+                    <option name="endCharacter" value="20" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/roulette_engine/patterns.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779652603369" />
+                  <option name="hash" value="871087324" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="Pattern" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/patterns.py" />
+                    <option name="startLine" value="20" />
+                    <option name="endLine" value="28" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="key" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/patterns.py" />
+                    <option name="startLine" value="27" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="28" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="symbolic_value" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/patterns.py" />
+                    <option name="startLine" value="31" />
+                    <option name="endLine" value="54" />
+                    <option name="endCharacter" value="65" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_generic_shape" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/patterns.py" />
+                    <option name="startLine" value="57" />
+                    <option name="endLine" value="67" />
+                    <option name="endCharacter" value="128" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="classify_sequence" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/patterns.py" />
+                    <option name="startLine" value="70" />
+                    <option name="endLine" value="96" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="detect_patterns" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/patterns.py" />
+                    <option name="startLine" value="99" />
+                    <option name="endLine" value="132" />
+                    <option name="endCharacter" value="16" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="historical_pattern_next_distribution" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/patterns.py" />
+                    <option name="startLine" value="135" />
+                    <option name="endLine" value="153" />
+                    <option name="endCharacter" value="15" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/tests/test_engine.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644774827" />
+                  <option name="hash" value="-1083930213" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_parse_csv_uses_only_number_column" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_engine.py" />
+                    <option name="startLine" value="6" />
+                    <option name="endLine" value="8" />
+                    <option name="endCharacter" value="43" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_parse_latest_first_reverses_to_oldest_first" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_engine.py" />
+                    <option name="startLine" value="11" />
+                    <option name="endLine" value="13" />
+                    <option name="endCharacter" value="72" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_parse_invalid_value_raises_validation_error" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_engine.py" />
+                    <option name="startLine" value="16" />
+                    <option name="endLine" value="18" />
+                    <option name="endCharacter" value="32" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_latest_row_treated_as_latest_when_configured" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_engine.py" />
+                    <option name="startLine" value="21" />
+                    <option name="endLine" value="24" />
+                    <option name="endCharacter" value="106" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_backtest_uses_only_previous_data" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_engine.py" />
+                    <option name="startLine" value="27" />
+                    <option name="endLine" value="44" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="spy_score" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_engine.py" />
+                    <option name="startLine" value="33" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="35" />
+                    <option name="endCharacter" value="38" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_no_future_leakage_actual_not_required_for_prediction" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_engine.py" />
+                    <option name="startLine" value="47" />
+                    <option name="endLine" value="58" />
+                    <option name="endCharacter" value="97" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="fake_score" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_engine.py" />
+                    <option name="startLine" value="52" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="54" />
+                    <option name="endCharacter" value="79" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/tests/test_input_and_backtest.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779652528116" />
+                  <option name="hash" value="534919260" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_csv_uses_only_number_column_and_latest_row_is_latest" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
+                    <option name="startLine" value="7" />
+                    <option name="endLine" value="9" />
+                    <option name="endCharacter" value="45" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_can_reverse_when_latest_row_not_latest" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
+                    <option name="startLine" value="12" />
+                    <option name="endLine" value="14" />
+                    <option name="endCharacter" value="73" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_invalid_values_raise_validation_error" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
+                    <option name="startLine" value="17" />
+                    <option name="endLine" value="19" />
+                    <option name="endCharacter" value="32" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_live_csv_removes_done_reverses_and_groups_sessions" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
+                    <option name="startLine" value="22" />
+                    <option name="endLine" value="34" />
+                    <option name="endCharacter" value="65" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_live_csv_keeps_backfilled_rows_with_same_number_and_timestamp" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
+                    <option name="startLine" value="37" />
+                    <option name="endLine" value="47" />
+                    <option name="endCharacter" value="61" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_backtest_uses_only_previous_data" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
+                    <option name="startLine" value="50" />
+                    <option name="endLine" value="66" />
+                    <option name="endCharacter" value="45" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="spy" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
+                    <option name="startLine" value="56" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="58" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/tests/test_metadata.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644985734" />
+                  <option name="hash" value="702811201" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_column_mapping_required_examples" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_metadata.py" />
+                    <option name="startLine" value="5" />
+                    <option name="endLine" value="8" />
+                    <option name="endCharacter" value="28" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_colour_mapping_required_examples" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_metadata.py" />
+                    <option name="startLine" value="11" />
+                    <option name="endLine" value="14" />
+                    <option name="endCharacter" value="34" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_sector_membership_required_examples" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_metadata.py" />
+                    <option name="startLine" value="17" />
+                    <option name="endLine" value="21" />
+                    <option name="endCharacter" value="36" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_wheel_neighbour_radius_two_for_32" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_metadata.py" />
+                    <option name="startLine" value="24" />
+                    <option name="endLine" value="25" />
+                    <option name="endCharacter" value="57" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_custom_arc_wrap_around_works" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_metadata.py" />
+                    <option name="startLine" value="28" />
+                    <option name="endLine" value="29" />
+                    <option name="endCharacter" value="62" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_default_custom_arcs_are_correct" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_metadata.py" />
+                    <option name="startLine" value="32" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="38" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/tests/test_patterns.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779644985838" />
+                  <option name="hash" value="1719468550" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_required_shape_patterns" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_patterns.py" />
+                    <option name="startLine" value="5" />
+                    <option name="endLine" value="11" />
+                    <option name="endCharacter" value="74" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_compression_and_expansion_detection" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_patterns.py" />
+                    <option name="startLine" value="14" />
+                    <option name="endLine" value="16" />
+                    <option name="endCharacter" value="65" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_decreasing_delta_pattern_and_not_same_column" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_patterns.py" />
+                    <option name="startLine" value="19" />
+                    <option name="endLine" value="23" />
+                    <option name="endCharacter" value="59" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/analytics/current_session_state.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779654273096" />
+                  <option name="hash" value="491815978" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/analytics/trading_session_analytics_latest.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779653747625" />
+                  <option name="hash" value="-272725529" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/analytics/trading_session_rollup_daily.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779653727527" />
+                  <option name="hash" value="-72034464" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/analytics/trading_session_rollup_monthly.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779653727527" />
+                  <option name="hash" value="1740250018" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/analytics/trading_session_rollup_weekly.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779653727527" />
+                  <option name="hash" value="1913511812" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/browser/storage_state.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779653727408" />
+                  <option name="hash" value="32819176" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/html/latest_capture_summary.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779654272627" />
+                  <option name="hash" value="205942696" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/shadow/trading_demo_balance_sheet.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779654273091" />
+                  <option name="hash" value="-1941029996" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/shadow/trading_demo_summary.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779654247541" />
+                  <option name="hash" value="-547349179" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/shadow/trading_runtime_event_summary.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779654273096" />
+                  <option name="hash" value="-38841568" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/shadow/trading_runtime_snapshot.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779654273092" />
+                  <option name="hash" value="2028386919" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
