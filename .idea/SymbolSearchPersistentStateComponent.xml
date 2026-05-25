@@ -1278,8 +1278,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779670517816" />
-                  <option name="hash" value="-703128049" />
+                  <option name="timeStamp" value="1779709082944" />
+                  <option name="hash" value="-1441069939" />
                 </FileMeta>
               </option>
               <option name="records">
@@ -1321,20 +1321,29 @@
                     <option name="language" value="py" />
                   </SymbolRecordBean>
                   <SymbolRecordBean>
-                    <option name="name" value="data_quality_summary" />
+                    <option name="name" value="source_aware_csv_profile" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
                     <option name="startLine" value="94" />
-                    <option name="endLine" value="111" />
+                    <option name="endLine" value="203" />
                     <option name="endCharacter" value="5" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="data_quality_summary" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="206" />
+                    <option name="endLine" value="233" />
+                    <option name="endCharacter" value="18" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
                   <SymbolRecordBean>
                     <option name="name" value="run_walk_forward_log" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
-                    <option name="startLine" value="114" />
-                    <option name="endLine" value="177" />
+                    <option name="startLine" value="236" />
+                    <option name="endLine" value="299" />
                     <option name="endCharacter" value="53" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1342,8 +1351,8 @@
                     <option name="name" value="analyze_live_csv_file" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
-                    <option name="startLine" value="180" />
-                    <option name="endLine" value="264" />
+                    <option name="startLine" value="302" />
+                    <option name="endLine" value="388" />
                     <option name="endCharacter" value="17" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1351,8 +1360,8 @@
                     <option name="name" value="live_terminal" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
-                    <option name="startLine" value="267" />
-                    <option name="endLine" value="344" />
+                    <option name="startLine" value="391" />
+                    <option name="endLine" value="468" />
                     <option name="endCharacter" value="91" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1360,8 +1369,8 @@
                     <option name="name" value="prediction_history" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
-                    <option name="startLine" value="347" />
-                    <option name="endLine" value="357" />
+                    <option name="startLine" value="471" />
+                    <option name="endLine" value="481" />
                     <option name="endCharacter" value="42" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1369,8 +1378,8 @@
                     <option name="name" value="print_history_preview" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
-                    <option name="startLine" value="360" />
-                    <option name="endLine" value="366" />
+                    <option name="startLine" value="484" />
+                    <option name="endLine" value="490" />
                     <option name="endCharacter" value="77" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1856,8 +1865,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779660640563" />
-                  <option name="hash" value="-2022541412" />
+                  <option name="timeStamp" value="1779709097422" />
+                  <option name="hash" value="-1651675669" />
                 </FileMeta>
               </option>
               <option name="records">
@@ -1908,11 +1917,20 @@
                     <option name="language" value="py" />
                   </SymbolRecordBean>
                   <SymbolRecordBean>
-                    <option name="name" value="test_backtest_uses_only_previous_data" />
+                    <option name="name" value="test_source_profile_treats_backfill_timestamp_repeats_as_snapshot_blocks" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
                     <option name="startLine" value="51" />
-                    <option name="endLine" value="67" />
+                    <option name="endLine" value="70" />
+                    <option name="endCharacter" value="77" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="test_backtest_uses_only_previous_data" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
+                    <option name="startLine" value="73" />
+                    <option name="endLine" value="89" />
                     <option name="endCharacter" value="45" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1920,9 +1938,9 @@
                     <option name="name" value="spy" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
-                    <option name="startLine" value="57" />
+                    <option name="startLine" value="79" />
                     <option name="startCharacter" value="4" />
-                    <option name="endLine" value="59" />
+                    <option name="endLine" value="81" />
                     <option name="endCharacter" value="55" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1930,8 +1948,8 @@
                     <option name="name" value="test_prediction_history_limit_uses_latest_n" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
-                    <option name="startLine" value="70" />
-                    <option name="endLine" value="71" />
+                    <option name="startLine" value="92" />
+                    <option name="endLine" value="93" />
                     <option name="endCharacter" value="62" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1939,8 +1957,8 @@
                     <option name="name" value="test_prediction_history_zero_uses_all_available_history" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
-                    <option name="startLine" value="74" />
-                    <option name="endLine" value="75" />
+                    <option name="startLine" value="96" />
+                    <option name="endLine" value="97" />
                     <option name="endCharacter" value="68" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1948,8 +1966,8 @@
                     <option name="name" value="test_prediction_history_rejects_negative_limit" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
-                    <option name="startLine" value="78" />
-                    <option name="endLine" value="80" />
+                    <option name="startLine" value="100" />
+                    <option name="endLine" value="102" />
                     <option name="endCharacter" value="41" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1957,8 +1975,8 @@
                     <option name="name" value="test_loss_streak_stats_counts_gaps_and_current_open_streak" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/tests/test_input_and_backtest.py" />
-                    <option name="startLine" value="83" />
-                    <option name="endLine" value="88" />
+                    <option name="startLine" value="105" />
+                    <option name="endLine" value="110" />
                     <option name="endCharacter" value="72" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -3077,8 +3095,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779709042726" />
-                  <option name="hash" value="1116564533" />
+                  <option name="timeStamp" value="1779709936816" />
+                  <option name="hash" value="1777970027" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -3149,8 +3167,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779709042717" />
-                  <option name="hash" value="1911419672" />
+                  <option name="timeStamp" value="1779709936268" />
+                  <option name="hash" value="-2104457653" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -3161,8 +3179,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779709042721" />
-                  <option name="hash" value="1583123312" />
+                  <option name="timeStamp" value="1779709051324" />
+                  <option name="hash" value="-1273735112" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -3185,8 +3203,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779709042726" />
-                  <option name="hash" value="-1255297978" />
+                  <option name="timeStamp" value="1779709051329" />
+                  <option name="hash" value="-675081092" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -3197,8 +3215,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779709042722" />
-                  <option name="hash" value="614186574" />
+                  <option name="timeStamp" value="1779709051325" />
+                  <option name="hash" value="-1792651542" />
                 </FileMeta>
               </option>
             </FileEntry>

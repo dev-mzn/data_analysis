@@ -13,7 +13,7 @@ from statistics import mean, median
 from typing import Any
 
 from .engine import GROUP_SIZES, RouletteEngine
-from .input import OutcomeRecord, parse_live_csv_records
+from .input import OutcomeRecord, parse_datetime, parse_live_csv_records, row_has_done
 from .metadata import SAFETY_NOTE, validate_number
 
 
@@ -91,7 +91,119 @@ def session_summary(records: list[OutcomeRecord]) -> list[dict[str, Any]]:
     return rows
 
 
-def data_quality_summary(records: list[OutcomeRecord]) -> dict[str, Any]:
+def source_aware_csv_profile(csv_path: str | Path) -> dict[str, Any]:
+    """Describe source-specific CSV shape without changing engine input.
+
+    Backfill snapshots often assign one observed timestamp to many ordered rows. That
+    timestamp repetition is expected and is not a duplicate signal by itself.
+    """
+    source_counts: Counter[str] = Counter()
+    table_counts: Counter[str] = Counter()
+    timestamp_counts: Counter[datetime] = Counter()
+    timestamp_source_counts: dict[str, Counter[datetime]] = defaultdict(Counter)
+    backfill_blocks: list[dict[str, Any]] = []
+    valid_rows = 0
+    done_rows = 0
+    invalid_number_rows = 0
+    current_block: dict[str, Any] | None = None
+
+    with Path(csv_path).open(newline="", encoding="utf-8") as handle:
+        reader = csv.DictReader(handle)
+        raw_rows = 0
+        for raw_index, row in enumerate(reader):
+            raw_rows += 1
+            if row_has_done(row):
+                done_rows += 1
+                if current_block:
+                    backfill_blocks.append(current_block)
+                    current_block = None
+                continue
+
+            raw_number = str(row.get("number", "")).strip()
+            if not raw_number.isdigit():
+                invalid_number_rows += 1
+                if current_block:
+                    backfill_blocks.append(current_block)
+                    current_block = None
+                continue
+
+            valid_rows += 1
+            source = (row.get("source") or "unknown").strip() or "unknown"
+            table_id = (row.get("table_id") or "unknown").strip() or "unknown"
+            settled_at = parse_datetime(row.get("settled_at"))
+            source_counts[source] += 1
+            table_counts[table_id] += 1
+            if settled_at:
+                timestamp_counts[settled_at] += 1
+                timestamp_source_counts[source][settled_at] += 1
+
+            is_backfill = source.lower() == "back_fill"
+            if is_backfill:
+                block_key = (source, row.get("settled_at") or "", table_id)
+                if current_block and current_block["block_key"] == block_key:
+                    current_block["rows"] += 1
+                    current_block["end_raw_index"] = raw_index
+                else:
+                    if current_block:
+                        backfill_blocks.append(current_block)
+                    current_block = {
+                        "block_key": block_key,
+                        "source": source,
+                        "table_id": table_id,
+                        "settled_at": row.get("settled_at") or "",
+                        "rows": 1,
+                        "start_raw_index": raw_index,
+                        "end_raw_index": raw_index,
+                    }
+            elif current_block:
+                backfill_blocks.append(current_block)
+                current_block = None
+
+    if current_block:
+        backfill_blocks.append(current_block)
+
+    repeated_by_source = {
+        source: sum(count - 1 for count in counts.values() if count > 1)
+        for source, counts in timestamp_source_counts.items()
+    }
+    recent_spin_repeated = repeated_by_source.get("recent_spin", 0)
+    warnings = []
+    if recent_spin_repeated:
+        warnings.append(
+            "recent_spin rows contain repeated settled_at values; verify live event timestamps are unique enough."
+        )
+
+    block_size_counts = Counter(block["rows"] for block in backfill_blocks)
+    largest_blocks = sorted(backfill_blocks, key=lambda block: block["rows"], reverse=True)[:10]
+    for block in largest_blocks:
+        block.pop("block_key", None)
+
+    return {
+        "raw_rows": raw_rows,
+        "valid_number_rows": valid_rows,
+        "done_marker_rows": done_rows,
+        "invalid_number_rows": invalid_number_rows,
+        "source_counts": dict(source_counts.most_common()),
+        "table_counts": dict(table_counts.most_common()),
+        "timestamp_policy": (
+            "Repeated settled_at values are expected inside back_fill snapshot blocks; "
+            "analysis preserves CSV row order and does not dedupe by timestamp."
+        ),
+        "repeated_timestamp_rows_total": sum(
+            count - 1 for count in timestamp_counts.values() if count > 1
+        ),
+        "repeated_timestamp_rows_by_source": repeated_by_source,
+        "backfill_snapshot_blocks": {
+            "count": len(backfill_blocks),
+            "rows": sum(block["rows"] for block in backfill_blocks),
+            "block_size_counts": dict(block_size_counts.most_common()),
+            "largest_blocks": largest_blocks,
+        },
+        "warnings": warnings,
+    }
+
+
+def data_quality_summary(records: list[OutcomeRecord], csv_profile: dict[str, Any] | None = None) -> dict[str, Any]:
     """Summarise ingestion without judging timestamps.
 
     Dates/times can repeat because of backfill behaviour in the source file, so this report
@@ -102,13 +214,23 @@ def data_quality_summary(records: list[OutcomeRecord]) -> dict[str, Any]:
         for count in Counter(record.settled_at for record in records if record.settled_at).values()
         if count > 1
     )
-    return {
+    summary = {
         "records": len(records),
         "number_column_policy": "Every valid row in the number column is kept; no dedupe is applied.",
         "repeated_timestamp_rows": repeated_timestamps,
+        "repeated_timestamp_interpretation": (
+            "Repeated timestamps are informational only. In back_fill rows they usually mean "
+            "multiple ordered snapshot rows were captured at the same observed_at time."
+        ),
         "date_usage": "settled_at is used only for session grouping; rows are not sorted by date.",
         "warnings": [],
     }
+    if csv_profile:
+        summary["source_counts"] = csv_profile.get("source_counts", {})
+        summary["done_marker_rows"] = csv_profile.get("done_marker_rows", 0)
+        summary["backfill_snapshot_blocks"] = csv_profile.get("backfill_snapshot_blocks", {})
+        summary["warnings"] = csv_profile.get("warnings", [])
+    return summary
 
 
 def run_walk_forward_log(
@@ -196,6 +318,7 @@ def analyze_live_csv_file(
 
     output_path = Path(output_dir)
     output_path.mkdir(parents=True, exist_ok=True)
+    csv_profile = source_aware_csv_profile(csv_path)
     group_hits, logs, session_hits, layer_hits = run_walk_forward_log(
         records,
         warmup=warmup,
@@ -225,7 +348,8 @@ def analyze_live_csv_file(
         "removed_done_rows": "Rows with any field exactly equal to Done are ignored.",
         "chronology": "Source file is latest row first; engine reverses cleaned rows and walks bottom/oldest to top/latest.",
         "date_usage": "settled_at is used only for session grouping; rows are not sorted by date.",
-        "data_quality": data_quality_summary(records),
+        "data_quality": data_quality_summary(records, csv_profile),
+        "csv_source_profile": csv_profile,
         "session_gap_minutes": session_gap_minutes,
         "warmup": warmup,
         "history_limit_per_prediction": history_limit,

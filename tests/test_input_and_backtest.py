@@ -2,7 +2,7 @@ import pytest
 
 from roulette_engine.engine import RouletteEngine
 from roulette_engine.input import parse_live_csv_records, parse_outcomes
-from roulette_engine.live_analysis import loss_streak_stats, prediction_history
+from roulette_engine.live_analysis import loss_streak_stats, prediction_history, source_aware_csv_profile
 
 
 def test_csv_uses_only_number_column_and_latest_row_is_latest():
@@ -46,6 +46,28 @@ def test_live_csv_keeps_backfilled_rows_with_same_number_and_timestamp(tmp_path)
     )
     records = parse_live_csv_records(csv_path, top_row_is_latest=True)
     assert [record.number for record in records] == [8, 7, 7]
+
+
+def test_source_profile_treats_backfill_timestamp_repeats_as_snapshot_blocks(tmp_path):
+    csv_path = tmp_path / "live.csv"
+    csv_path.write_text(
+        "table_id,number,color,settled_at,source,boost_multiplier\n"
+        "EVO_LIGHTNING,9,RED,2026-05-24 10:23:00+00:00,recent_spin,\n"
+        "Done,Done,Done,2026-05-24T10:22:30+00:00,Done,Done\n"
+        "EVO_LIGHTNING,7,RED,2026-05-24 10:21:00+00:00,back_fill,\n"
+        "EVO_LIGHTNING,7,RED,2026-05-24 10:21:00+00:00,back_fill,\n"
+        "EVO_LIGHTNING,8,BLACK,2026-05-24 10:21:00+00:00,back_fill,\n",
+        encoding="utf-8",
+    )
+
+    profile = source_aware_csv_profile(csv_path)
+
+    assert profile["valid_number_rows"] == 4
+    assert profile["done_marker_rows"] == 1
+    assert profile["source_counts"] == {"back_fill": 3, "recent_spin": 1}
+    assert profile["backfill_snapshot_blocks"]["count"] == 1
+    assert profile["backfill_snapshot_blocks"]["rows"] == 3
+    assert profile["backfill_snapshot_blocks"]["block_size_counts"] == {3: 1}
 
 
 def test_backtest_uses_only_previous_data(monkeypatch):
