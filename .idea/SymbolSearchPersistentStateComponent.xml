@@ -751,8 +751,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779659143575" />
-                  <option name="hash" value="813596139" />
+                  <option name="timeStamp" value="1779669387568" />
+                  <option name="hash" value="-1323459747" />
                 </FileMeta>
               </option>
               <option name="records">
@@ -762,7 +762,7 @@
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/cli.py" />
                     <option name="startLine" value="27" />
-                    <option name="endLine" value="79" />
+                    <option name="endLine" value="86" />
                     <option name="endCharacter" value="52" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
@@ -1278,8 +1278,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779660627727" />
-                  <option name="hash" value="2145630367" />
+                  <option name="timeStamp" value="1779670517816" />
+                  <option name="hash" value="-703128049" />
                 </FileMeta>
               </option>
               <option name="records">
@@ -1352,17 +1352,26 @@
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
                     <option name="startLine" value="267" />
-                    <option name="endLine" value="334" />
-                    <option name="endCharacter" value="31" />
+                    <option name="endLine" value="344" />
+                    <option name="endCharacter" value="91" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
                   <SymbolRecordBean>
                     <option name="name" value="prediction_history" />
                     <option name="kind" value="FUNCTION" />
                     <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
-                    <option name="startLine" value="337" />
-                    <option name="endLine" value="347" />
+                    <option name="startLine" value="347" />
+                    <option name="endLine" value="357" />
                     <option name="endCharacter" value="42" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="print_history_preview" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/roulette_engine/live_analysis.py" />
+                    <option name="startLine" value="360" />
+                    <option name="endLine" value="366" />
+                    <option name="endCharacter" value="77" />
                     <option name="language" value="py" />
                   </SymbolRecordBean>
                 </list>
@@ -2071,13 +2080,1005 @@
             </FileEntry>
           </value>
         </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779666279446" />
+                  <option name="hash" value="-819257272" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="StrategyEntry" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py" />
+                    <option name="startLine" value="75" />
+                    <option name="endLine" value="79" />
+                    <option name="endCharacter" value="84" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="StrategyOrchestrator" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py" />
+                    <option name="startLine" value="82" />
+                    <option name="endLine" value="571" />
+                    <option name="endCharacter" value="18" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="__init__" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py" />
+                    <option name="startLine" value="84" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="508" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_is_strategy_enabled" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py" />
+                    <option name="startLine" value="510" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="511" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="set_enabled" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py" />
+                    <option name="startLine" value="513" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="518" />
+                    <option name="endCharacter" value="22" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="enabled_strategies" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py" />
+                    <option name="startLine" value="520" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="521" />
+                    <option name="endCharacter" value="68" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="decide" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py" />
+                    <option name="startLine" value="523" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="548" />
+                    <option name="endCharacter" value="21" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="signals" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestrator.py" />
+                    <option name="startLine" value="550" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="571" />
+                    <option name="endCharacter" value="18" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestratorAdapter.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779666391893" />
+                  <option name="hash" value="2055174195" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="_env_bool" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestratorAdapter.py" />
+                    <option name="startLine" value="12" />
+                    <option name="endLine" value="16" />
+                    <option name="endCharacter" value="70" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="BetDecision" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestratorAdapter.py" />
+                    <option name="startLine" value="24" />
+                    <option name="endLine" value="29" />
+                    <option name="endCharacter" value="38" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="StrategyOrchestratorAdapter" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestratorAdapter.py" />
+                    <option name="startLine" value="146" />
+                    <option name="endLine" value="323" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="__init__" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestratorAdapter.py" />
+                    <option name="startLine" value="147" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="155" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="decide_next_bet" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/StrategyOrchestratorAdapter.py" />
+                    <option name="startLine" value="158" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="323" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779668100325" />
+                  <option name="hash" value="1666990524" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="_ensure_roulette_engine_importable" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="11" />
+                    <option name="endLine" value="31" />
+                    <option name="endCharacter" value="18" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_int_env" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="40" />
+                    <option name="endLine" value="47" />
+                    <option name="endCharacter" value="22" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_bool_env" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="50" />
+                    <option name="endLine" value="59" />
+                    <option name="endCharacter" value="24" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="DynamicRouletteStateScoringStrategy" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="62" />
+                    <option name="endLine" value="244" />
+                    <option name="endCharacter" value="36" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="__init__" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="71" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="91" />
+                    <option name="endCharacter" value="38" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_default_seed_csv_path" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="93" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="102" />
+                    <option name="endCharacter" value="23" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_default_backfill_marker_path" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="104" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="108" />
+                    <option name="endCharacter" value="132" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_bounded" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="110" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="114" />
+                    <option name="endCharacter" value="45" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_load_seed_history_once" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="116" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="127" />
+                    <option name="endCharacter" value="85" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_base_meta" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="129" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="141" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_ensure_backfill_ready" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="143" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="158" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_contains_sequence" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="161" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="171" />
+                    <option name="endCharacter" value="20" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_merge_live_history" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="173" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="198" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="select_numbers" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="200" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="238" />
+                    <option name="endCharacter" value="20" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="signal_reason" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="240" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="241" />
+                    <option name="endCharacter" value="32" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="signal_meta" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/DynamicRouletteStateScoringStrategy.py" />
+                    <option name="startLine" value="243" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="244" />
+                    <option name="endCharacter" value="36" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779666257701" />
+                  <option name="hash" value="106409267" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="dozen_of" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="12" />
+                    <option name="endLine" value="17" />
+                    <option name="endCharacter" value="12" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="mod10_family" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="19" />
+                    <option name="endLine" value="26" />
+                    <option name="endCharacter" value="14" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="digit_sum" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="28" />
+                    <option name="endLine" value="30" />
+                    <option name="endCharacter" value="31" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="digit_sum_family" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="32" />
+                    <option name="endLine" value="42" />
+                    <option name="endCharacter" value="24" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="wheel_neighbours" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="48" />
+                    <option name="endLine" value="58" />
+                    <option name="endCharacter" value="22" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="StrategySignal" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="61" />
+                    <option name="endLine" value="66" />
+                    <option name="endCharacter" value="54" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="BetDecision" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="72" />
+                    <option name="endLine" value="76" />
+                    <option name="endCharacter" value="54" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="StrategyAdapter" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="78" />
+                    <option name="endLine" value="90" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="__init__" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="79" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="81" />
+                    <option name="endCharacter" value="74" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="decide_next_bet" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="83" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="90" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="BetOrchestrator" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="95" />
+                    <option name="endLine" value="105" />
+                    <option name="endCharacter" value="11" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="decide_next_bet" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/algorithms/strategies/common.py" />
+                    <option name="startLine" value="98" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="105" />
+                    <option name="endCharacter" value="11" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779668071749" />
+                  <option name="hash" value="-1995521523" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="RealTimeExtractor" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="22" />
+                    <option name="endLine" value="1045" />
+                    <option name="endCharacter" value="34" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="__init__" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="24" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="66" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="history_section_selector" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="72" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="73" />
+                    <option name="endCharacter" value="47" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="max_records" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="75" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="76" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_extract_numbers_from_dom" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="78" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="85" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="run_live" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="91" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="209" />
+                    <option name="endCharacter" value="38" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_find_evolution_frame" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="215" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="230" />
+                    <option name="endCharacter" value="24" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_open_live_page" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="232" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="261" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_clear_storage_on_close_enabled" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="263" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="265" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_watch_status" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="271" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="364" />
+                    <option name="endCharacter" value="50" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_enrich_spin_event" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="370" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="372" />
+                    <option name="endCharacter" value="12" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_enrich_short_history_event" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="374" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="376" />
+                    <option name="endCharacter" value="12" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_watch_recent_history" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="380" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="496" />
+                    <option name="endCharacter" value="50" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_read_recent_strip_snapshot" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="498" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="541" />
+                    <option name="endCharacter" value="34" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_extract_short_history" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="547" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="602" />
+                    <option name="endCharacter" value="22" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_extract_long_history" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="608" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="734" />
+                    <option name="endCharacter" value="27" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="request_shutdown" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="741" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="746" />
+                    <option name="endCharacter" value="16" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shutdown_requested" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="748" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="749" />
+                    <option name="endCharacter" value="93" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_color_by_class" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="753" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="763" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_is_cycle_refresh_trigger" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="765" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="771" />
+                    <option name="endCharacter" value="49" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_consume_status_events" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="773" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="825" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_run_cycle_refresh" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="827" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="889" />
+                    <option name="endCharacter" value="43" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_write_dynamic_engine_backfill_marker" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="891" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="905" />
+                    <option name="endCharacter" value="105" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_setup_status_task" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="907" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="918" />
+                    <option name="endCharacter" value="26" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_watch_chip_stack" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="924" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="1038" />
+                    <option name="endCharacter" value="50" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="get_current_frame" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/etl/extractors/e_888/RealTimeExtractor.py" />
+                    <option name="startLine" value="1040" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="1045" />
+                    <option name="endCharacter" value="34" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779668045022" />
+                  <option name="hash" value="1219333182" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="_project_root" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="17" />
+                    <option name="endLine" value="20" />
+                    <option name="endCharacter" value="25" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_trading_dir" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="23" />
+                    <option name="endLine" value="24" />
+                    <option name="endCharacter" value="38" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_trading_artifacts_root" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="27" />
+                    <option name="endLine" value="28" />
+                    <option name="endCharacter" value="39" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_trading_logs_dir" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="31" />
+                    <option name="endLine" value="32" />
+                    <option name="endCharacter" value="34" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_configure_env" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="35" />
+                    <option name="endLine" value="48" />
+                    <option name="endCharacter" value="63" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_load_dotenv_if_present" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="51" />
+                    <option name="endLine" value="72" />
+                    <option name="endCharacter" value="41" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_env_str" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="75" />
+                    <option name="endLine" value="80" />
+                    <option name="endCharacter" value="27" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_env_int" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="83" />
+                    <option name="endLine" value="90" />
+                    <option name="endCharacter" value="27" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_env_float_optional" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="93" />
+                    <option name="endLine" value="100" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_env_bool" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="103" />
+                    <option name="endLine" value="112" />
+                    <option name="endCharacter" value="24" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_build_parser" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="115" />
+                    <option name="endLine" value="167" />
+                    <option name="endCharacter" value="17" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_read_last_legacy_dummy_bankroll" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="170" />
+                    <option name="endLine" value="203" />
+                    <option name="endCharacter" value="19" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_resolve_demo_session_seed" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="206" />
+                    <option name="endLine" value="261" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_build_shadow_dir" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="264" />
+                    <option name="endLine" value="266" />
+                    <option name="endCharacter" value="79" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_dynamic_engine_backfill_marker_path" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="269" />
+                    <option name="endLine" value="273" />
+                    <option name="endCharacter" value="90" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_should_stop_after_win_near_runtime_end" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="276" />
+                    <option name="endLine" value="299" />
+                    <option name="endCharacter" value="75" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_demo_auto_restart_enabled" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="302" />
+                    <option name="endLine" value="306" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_strategy_max_numbers_per_bet" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="309" />
+                    <option name="endLine" value="310" />
+                    <option name="endCharacter" value="75" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_after_profit_target_action" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="313" />
+                    <option name="endLine" value="315" />
+                    <option name="endCharacter" value="85" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_restart_delay_for_exit_reason" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="318" />
+                    <option name="endLine" value="340" />
+                    <option name="endCharacter" value="12" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_should_stop_for_session_guard" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="343" />
+                    <option name="endLine" value="361" />
+                    <option name="endCharacter" value="29" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_run_shadow_runtime_once" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="364" />
+                    <option name="endLine" value="847" />
+                    <option name="endCharacter" value="22" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="on_bundle" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="673" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="755" />
+                    <option name="endCharacter" value="13" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_stop_later" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="759" />
+                    <option name="startCharacter" value="8" />
+                    <option name="endLine" value="762" />
+                    <option name="endCharacter" value="39" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="run_shadow_runtime" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="850" />
+                    <option name="endLine" value="913" />
+                    <option name="endCharacter" value="57" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_run_shadow" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="916" />
+                    <option name="endLine" value="917" />
+                    <option name="endCharacter" value="51" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="main" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/app/run_e888_shadow.py" />
+                    <option name="startLine" value="920" />
+                    <option name="endLine" value="939" />
+                    <option name="endCharacter" value="117" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
         <entry key="$PROJECT_DIR$/../event_plus/trading/artifacts/analytics/current_session_state.json">
           <value>
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664610687" />
-                  <option name="hash" value="-1899891328" />
+                  <option name="timeStamp" value="1779709042726" />
+                  <option name="hash" value="1116564533" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2088,8 +3089,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664632370" />
-                  <option name="hash" value="489357568" />
+                  <option name="timeStamp" value="1779708616273" />
+                  <option name="hash" value="-239176863" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2100,8 +3101,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664610698" />
-                  <option name="hash" value="-334552185" />
+                  <option name="timeStamp" value="1779708593615" />
+                  <option name="hash" value="223198681" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2112,8 +3113,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664610699" />
-                  <option name="hash" value="-458494619" />
+                  <option name="timeStamp" value="1779708593615" />
+                  <option name="hash" value="1138661506" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2124,8 +3125,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664610698" />
-                  <option name="hash" value="2082591791" />
+                  <option name="timeStamp" value="1779708593615" />
+                  <option name="hash" value="1624500260" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2136,8 +3137,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664610554" />
-                  <option name="hash" value="1873147062" />
+                  <option name="timeStamp" value="1779708593444" />
+                  <option name="hash" value="-1422100819" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2148,8 +3149,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664610672" />
-                  <option name="hash" value="133703961" />
+                  <option name="timeStamp" value="1779709042717" />
+                  <option name="hash" value="1911419672" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2160,8 +3161,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664073128" />
-                  <option name="hash" value="-1864265323" />
+                  <option name="timeStamp" value="1779709042721" />
+                  <option name="hash" value="1583123312" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2172,8 +3173,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664057925" />
-                  <option name="hash" value="-1744827615" />
+                  <option name="timeStamp" value="1779669952212" />
+                  <option name="hash" value="1382374107" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2184,8 +3185,8 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664073133" />
-                  <option name="hash" value="1639826614" />
+                  <option name="timeStamp" value="1779709042726" />
+                  <option name="hash" value="-1255297978" />
                 </FileMeta>
               </option>
             </FileEntry>
@@ -2196,9 +3197,105 @@
             <FileEntry>
               <option name="meta">
                 <FileMeta>
-                  <option name="timeStamp" value="1779664073129" />
-                  <option name="hash" value="-1240361056" />
+                  <option name="timeStamp" value="1779709042722" />
+                  <option name="hash" value="614186574" />
                 </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/config/profiles/demo_safe.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779698927858" />
+                  <option name="hash" value="-1107550536" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../event_plus/trading/desks/OrchestratorStrategyDesk.py">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1779666909662" />
+                  <option name="hash" value="246444933" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="_env_bool" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/desks/OrchestratorStrategyDesk.py" />
+                    <option name="startLine" value="14" />
+                    <option name="endLine" value="18" />
+                    <option name="endCharacter" value="70" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="OrchestratorStrategyDesk" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/desks/OrchestratorStrategyDesk.py" />
+                    <option name="startLine" value="21" />
+                    <option name="endLine" value="187" />
+                    <option name="endCharacter" value="44" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="__init__" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/desks/OrchestratorStrategyDesk.py" />
+                    <option name="startLine" value="29" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="57" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="decide_next_spin" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/desks/OrchestratorStrategyDesk.py" />
+                    <option name="startLine" value="59" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="115" />
+                    <option name="endCharacter" value="32" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_record_dynamic_previous_outcome" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/desks/OrchestratorStrategyDesk.py" />
+                    <option name="startLine" value="117" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="152" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="_log_dynamic_engine_summary" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/desks/OrchestratorStrategyDesk.py" />
+                    <option name="startLine" value="154" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="176" />
+                    <option name="endCharacter" value="88" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="decide_from_market_state" />
+                    <option name="kind" value="FUNCTION" />
+                    <option name="filePath" value="$PROJECT_DIR$/../event_plus/trading/desks/OrchestratorStrategyDesk.py" />
+                    <option name="startLine" value="178" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="187" />
+                    <option name="endCharacter" value="44" />
+                    <option name="language" value="py" />
+                  </SymbolRecordBean>
+                </list>
               </option>
             </FileEntry>
           </value>

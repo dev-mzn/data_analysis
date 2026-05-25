@@ -269,6 +269,7 @@ def live_terminal(
     *,
     history_limit: int = 500,
     session_gap_minutes: int = 10,
+    seed_preview: int = 10,
 ) -> None:
     records = parse_live_csv_records(seed_csv_path, session_gap_minutes=session_gap_minutes) if seed_csv_path else []
     outcomes = [record.number for record in records]
@@ -276,7 +277,14 @@ def live_terminal(
     live_hits = {5: [], 8: [], 12: []}
     print(SAFETY_NOTE)
     if seed_csv_path:
+        seed_path = Path(seed_csv_path)
+        print(f"Seed CSV: {seed_path}")
         print(f"Seeded with {len(outcomes)} historical outcomes from CSV.")
+        preview_count = max(0, int(seed_preview))
+        if preview_count:
+            print_history_preview(outcomes, preview_count, label="CSV")
+            if outcomes:
+                print(f"Next CLI input should be outcomes after: {outcomes[-1]}")
     else:
         print("No seed CSV loaded. Live mode will build history only from entered numbers.")
     if history_limit == 0:
@@ -288,9 +296,9 @@ def live_terminal(
         if outcomes:
             prediction = RouletteEngine().predict(prediction_history(outcomes, history_limit))
             prior_ranked = [detail.number for detail in prediction.top(12)]
-            print("Top 5:", prior_ranked[:5])
-            print("Top 8:", prior_ranked[:8])
-            print("Top 12:", prior_ranked[:12])
+            print("Top 5:", sorted(prior_ranked[:5]))
+            print("Top 8:", sorted(prior_ranked[:8]))
+            print("Top 12:", sorted(prior_ranked[:12]))
             for detail in prediction.top(5):
                 why = "; ".join(detail.supports[:3]) or "combined normalized evidence"
                 print(f"  {detail.number}: score={detail.final_score} why={why}")
@@ -332,6 +340,8 @@ def live_terminal(
                 ),
             )
         outcomes.append(actual)
+        if seed_preview:
+            print_history_preview(outcomes, max(0, int(seed_preview)), label="CLI history")
 
 
 def prediction_history(outcomes: list[int], history_limit: int) -> list[int]:
@@ -345,3 +355,12 @@ def prediction_history(outcomes: list[int], history_limit: int) -> list[int]:
     if history_limit == 0:
         return list(outcomes)
     return list(outcomes[-history_limit:])
+
+
+def print_history_preview(outcomes: list[int], preview_count: int, *, label: str) -> None:
+    if preview_count <= 0:
+        return
+    latest_newest_first = list(reversed(outcomes[-preview_count:]))
+    engine_tail = outcomes[-preview_count:]
+    print(f"{label} latest {len(latest_newest_first)}, newest -> oldest: {latest_newest_first}")
+    print(f"Engine tail {len(engine_tail)}, oldest -> newest: {engine_tail}")
