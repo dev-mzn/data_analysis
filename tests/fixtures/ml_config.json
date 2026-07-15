@@ -1,0 +1,7 @@
+{
+  "data_file": "tests/fixtures/ml_outcomes.csv",
+  "latest_row_is_latest": true,
+  "candidate_windows": [5, 8, 10],
+  "validation_fraction": 0.2,
+  "smoothing": 0.7
+}
