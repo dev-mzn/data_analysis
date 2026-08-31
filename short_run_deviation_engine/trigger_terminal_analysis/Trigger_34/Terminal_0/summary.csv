@@ -1,5 +1,0 @@
-number,total_wins,avg_losses_before_win,median_losses_before_win,min_losses,max_losses,hit_within_2_pct,hit_within_4_pct,hit_within_6_pct,hit_within_8_pct,hit_within_10_pct,hit_within_15_pct
-30,712,4.51,3.0,0,14,41.15,61.38,72.75,80.06,86.1,100.0
-20,665,4.69,4,0,14,35.34,57.44,70.98,80.9,87.22,100.0
-10,755,4.59,4,0,14,37.62,56.95,68.48,76.95,88.34,100.0
-0,782,5.6,5.0,0,14,29.92,42.84,58.06,70.33,81.97,100.0
